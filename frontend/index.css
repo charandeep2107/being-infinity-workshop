@@ -21,3 +21,27 @@
     padding: 10px;
 }
 
+
+#navbar{
+
+    border-style:  solid;
+    
+    text-align: center;
+    border-radius: 27px;
+    margin-bottom: 20px;
+    margin-top: 3px;
+    background-color: #9a79027e;
+    padding: 10px;
+    
+    
+}
+
+#navbar a{
+    text-decoration: none;
+    padding: 10px;
+}
+
+body{
+    margin: 0;
+}
+
